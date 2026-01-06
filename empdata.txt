@@ -1,0 +1,222 @@
+[
+  {
+    "department": "IT",
+    "email": "john.doe@example.com",
+    "firstname": "John",
+    "hiredate": "2019-03-15",
+    "id": 101,
+    "lastname": "Doe",
+    "position": "Software Engineer",
+    "salary": 85000,
+    "skills": ["Python", "SQL", "Spark"]
+  },
+  {
+    "department": "HR",
+    "email": "sarah.smith@example.com",
+    "firstname": "Sarah",
+    "hiredate": "2020-07-10",
+    "id": 102,
+    "lastname": "Smith",
+    "position": "HR Manager",
+    "salary": 90000,
+    "skills": ["Recruiting", "Compliance"]
+  },
+  {
+    "department": "Finance",
+    "email": "michael.jones@example.com",
+    "firstname": "Michael",
+    "hiredate": "2018-11-20",
+    "id": 103,
+    "lastname": "Jones",
+    "position": "Financial Analyst",
+    "salary": 78000,
+    "skills": ["Excel", "Tableau", "Forecasting"]
+  },
+  {
+    "department": "IT",
+    "email": "emma.brown@example.com",
+    "firstname": "Emma",
+    "hiredate": "2021-01-05",
+    "id": 104,
+    "lastname": "Brown",
+    "position": "Data Engineer",
+    "salary": 95000,
+    "skills": ["Python", "Airflow", "Spark"]
+  },
+  {
+    "department": "Sales",
+    "email": "li.wang@example.com",
+    "firstname": "Li",
+    "hiredate": "2017-06-14",
+    "id": 105,
+    "lastname": "Wang",
+    "position": "Sales Executive",
+    "salary": 72000,
+    "skills": ["Negotiation", "CRM"]
+  },
+  {
+    "department": "Marketing",
+    "email": "olivia.davis@example.com",
+    "firstname": "Olivia",
+    "hiredate": "2019-09-30",
+    "id": 106,
+    "lastname": "Davis",
+    "position": "Marketing Specialist",
+    "salary": 68000,
+    "skills": ["SEO", "Content Writing"]
+  },
+  {
+    "department": "IT",
+    "email": "daniel.miller@example.com",
+    "firstname": "Daniel",
+    "hiredate": "2016-12-01",
+    "id": 107,
+    "lastname": "Miller",
+    "position": "DevOps Engineer",
+    "salary": 98000,
+    "skills": ["AWS", "Docker", "Kubernetes"]
+  },
+  {
+    "department": "Finance",
+    "email": "ava.garcia@example.com",
+    "firstname": "Ava",
+    "hiredate": "2018-04-21",
+    "id": 108,
+    "lastname": "Garcia",
+    "position": "Accountant",
+    "salary": 74000,
+    "skills": ["SAP", "Taxation"]
+  },
+  {
+    "department": "HR",
+    "email": "robert.martin@example.com",
+    "firstname": "Robert",
+    "hiredate": "2022-02-18",
+    "id": 109,
+    "lastname": "Martin",
+    "position": "HR Executive",
+    "salary": 65000,
+    "skills": ["Onboarding", "Payroll"]
+  },
+  {
+    "department": "IT",
+    "email": "sofia.lopez@example.com",
+    "firstname": "Sofia",
+    "hiredate": "2017-01-10",
+    "id": 110,
+    "lastname": "Lopez",
+    "position": "Data Scientist",
+    "salary": 105000,
+    "skills": ["Python", "ML", "Spark"]
+  },
+  {
+    "department": "Sales",
+    "email": "james.clark@example.com",
+    "firstname": "James",
+    "hiredate": "2019-08-12",
+    "id": 111,
+    "lastname": "Clark",
+    "position": "Sales Manager",
+    "salary": 88000,
+    "skills": ["Leadership", "Sales Strategy"]
+  },
+  {
+    "department": "Marketing",
+    "email": "isabella.lewis@example.com",
+    "firstname": "Isabella",
+    "hiredate": "2020-03-08",
+    "id": 112,
+    "lastname": "Lewis",
+    "position": "Brand Manager",
+    "salary": 92000,
+    "skills": ["Branding", "Market Research"]
+  },
+  {
+    "department": "IT",
+    "email": "ethan.walker@example.com",
+    "firstname": "Ethan",
+    "hiredate": "2021-11-20",
+    "id": 113,
+    "lastname": "Walker",
+    "position": "Cloud Engineer",
+    "salary": 93000,
+    "skills": ["Azure", "Terraform"]
+  },
+  {
+    "department": "Finance",
+    "email": "mia.hall@example.com",
+    "firstname": "Mia",
+    "hiredate": "2015-10-15",
+    "id": 114,
+    "lastname": "Hall",
+    "position": "Senior Accountant",
+    "salary": 89000,
+    "skills": ["Financial Reporting", "Audit"]
+  },
+  {
+    "department": "HR",
+    "email": "noah.allen@example.com",
+    "firstname": "Noah",
+    "hiredate": "2018-05-22",
+    "id": 115,
+    "lastname": "Allen",
+    "position": "HR Business Partner",
+    "salary": 97000,
+    "skills": ["Employee Relations", "Strategy"]
+  },
+  {
+    "department": "IT",
+    "email": "amelia.young@example.com",
+    "firstname": "Amelia",
+    "hiredate": "2022-07-25",
+    "id": 116,
+    "lastname": "Young",
+    "position": "Backend Developer",
+    "salary": 84000,
+    "skills": ["Java", "SQL"]
+  },
+  {
+    "department": "Sales",
+    "email": "elijah.king@example.com",
+    "firstname": "Elijah",
+    "hiredate": "2020-12-04",
+    "id": 117,
+    "lastname": "King",
+    "position": "Sales Rep",
+    "salary": 62000,
+    "skills": ["Lead Generation", "Communication"]
+  },
+  {
+    "department": "Marketing",
+    "email": "charlotte.scott@example.com",
+    "firstname": "Charlotte",
+    "hiredate": "2016-04-11",
+    "id": 118,
+    "lastname": "Scott",
+    "position": "Digital Marketer",
+    "salary": 76000,
+    "skills": ["PPC", "Analytics"]
+  },
+  {
+    "department": "IT",
+    "email": "logan.adams@example.com",
+    "firstname": "Logan",
+    "hiredate": "2019-01-19",
+    "id": 119,
+    "lastname": "Adams",
+    "position": "Full Stack Developer",
+    "salary": 102000,
+    "skills": ["React", "Node.js", "SQL"]
+  },
+  {
+    "department": "Finance",
+    "email": "harper.baker@example.com",
+    "firstname": "Harper",
+    "hiredate": "2021-09-07",
+    "id": 120,
+    "lastname": "Baker",
+    "position": "Investment Analyst",
+    "salary": 96000,
+    "skills": ["Stocks", "Risk Analysis"]
+  }
+]
